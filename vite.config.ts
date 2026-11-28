@@ -1,11 +1,11 @@
-import path from 'node:path';
+import path from 'node:path'
 
-import react from '@vitejs/plugin-react';
-import { defineConfig } from 'vite';
+import react from '@vitejs/plugin-react'
+import { defineConfig } from 'vite'
 
 // https://vite.dev/config/
 export default defineConfig({
-  base: process.env.VITE_BASE_URL || '/',
+  base: '/',
   plugins: [
     react({
       babel: {
@@ -18,4 +18,4 @@ export default defineConfig({
       '@': path.resolve(import.meta.dirname, './src'),
     },
   },
-});
+})
